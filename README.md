@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/linuxpert.png" alt="Mascote oficial do Linuxpert" width="150">
+
 # Linuxpert Apps
 
 **Ferramentas para um Linux mais prático.**
@@ -11,6 +13,8 @@ Portfólio oficial de aplicativos desenvolvidos por **Jonatan Luiz Gouvea | Linu
 [Site oficial](https://www.linuxpert.com.br/) · [YouTube](https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/) · [Comunidade](https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN)
 
 **25 aplicativos no catálogo · 5 categorias · Interface modular**
+
+Formatos previstos: **Flatpak · DEB · AppImage**
 
 </div>
 
@@ -99,11 +103,17 @@ A interface foi desenvolvida em HTML, CSS e JavaScript puro, com CSS Grid, Flexb
 
 > Os links individuais de download e os ícones definitivos serão cadastrados conforme a disponibilização de cada aplicativo. Enquanto isso, o botão Download direciona ao site Linuxpert. A presença no catálogo não significa que já exista um pacote publicado.
 
-### Formatos de distribuição
+### Formatos de distribuição previstos
 
-- **DEB (.deb):** para distribuições compatíveis com esse formato, como Debian, Ubuntu e Linux Mint.
-- **AppImage:** formato portátil, sujeito aos requisitos de cada aplicativo.
-- **Shell (.sh):** quando disponibilizado pelo projeto.
+O Linuxpert Apps terá versões em **Flatpak, DEB e AppImage**, ampliando as opções de instalação em diferentes distribuições Linux.
+
+| Formato | Características |
+| :--- | :--- |
+| **Flatpak** | Distribuição de aplicativos em diferentes distribuições Linux, com isolamento e permissões ajustadas às necessidades de cada programa. |
+| **DEB (.deb)** | Pacotes para Debian, Ubuntu, Linux Mint e outras distribuições compatíveis. |
+| **AppImage (.AppImage)** | Aplicativos portáteis, normalmente sem necessidade de instalação tradicional. |
+
+A disponibilização será feita progressivamente, conforme a compatibilidade técnica e os requisitos de cada aplicativo. As versões Flatpak ainda não são anunciadas como publicadas no Flathub. Scripts Shell também poderão ser disponibilizados quando aplicável.
 
 Exemplos de instalação, quando o arquivo correspondente estiver disponível:
 
