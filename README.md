@@ -37,7 +37,7 @@ A versão **V6 Modular** apresenta uma experiência de descoberta inspirada nas 
 | **Pesquisa instantânea** | Busca por nome, descrição e categoria |
 | **Navegação organizada** | Cinco categorias e páginas de informações |
 | **Grade e lista** | Alternância de visualização e ordenação alfabética |
-| **Páginas individuais** | Descrição, categoria, plataforma e botão Download |
+| **Páginas individuais** | Descrição, categoria, plataforma e botão Download com aviso de lançamento para aplicativos ainda indisponíveis |
 | **Temas claro e escuro** | Preferência visual salva localmente no navegador |
 | **Identidade Linuxpert** | Mascote oficial e ícones provisórios para o catálogo |
 
@@ -101,7 +101,7 @@ A interface foi desenvolvida em HTML, CSS e JavaScript puro, com CSS Grid, Flexb
 2. Escolha o aplicativo e clique em **Download**.
 3. Consulte as instruções, a disponibilidade e os requisitos do programa.
 
-> Os links individuais de download e os ícones definitivos serão cadastrados conforme a disponibilização de cada aplicativo. Enquanto isso, o botão Download direciona ao site Linuxpert. A presença no catálogo não significa que já exista um pacote publicado.
+> Os links individuais de download e os ícones definitivos serão cadastrados conforme a disponibilização de cada aplicativo. Enquanto isso, os aplicativos sem link cadastrado exibem um aviso **Em breve!** ao clicar em Download. Quando houver um link real, o botão abrirá a página de download correspondente. A presença no catálogo não significa que já exista um pacote publicado.
 
 ### Formatos de distribuição previstos
 
