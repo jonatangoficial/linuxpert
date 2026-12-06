@@ -101,7 +101,7 @@ A interface foi desenvolvida em HTML, CSS e JavaScript puro, com CSS Grid, Flexb
 2. Escolha o aplicativo e clique em **Download**.
 3. Consulte as instruções, a disponibilidade e os requisitos do programa.
 
-> Os links individuais de download e os ícones definitivos serão cadastrados conforme a disponibilização de cada aplicativo. Enquanto isso, os aplicativos sem link cadastrado exibem um aviso **Em breve!** ao clicar em Download. Quando houver um link real, o botão abrirá a página de download correspondente. A presença no catálogo não significa que já exista um pacote publicado.
+> Os links individuais de download e os ícones definitivos serão cadastrados conforme a disponibilização de cada aplicativo. Enquanto isso, os aplicativos sem link cadastrado exibem um aviso **Em breve!** ao clicar em Download. No momento, todos os 25 aplicativos aguardam lançamento. Cada download será liberado individualmente quando o aplicativo for publicado e possuir um link real; até lá, o botão exibirá o aviso. A presença no catálogo não significa que já exista um pacote publicado.
 
 ### Formatos de distribuição previstos
 
