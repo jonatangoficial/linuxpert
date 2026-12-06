@@ -148,7 +148,15 @@ Para visualizar o projeto localmente, abra o arquivo `index.html` no navegador.
 
 ## Licença
 
-A licença declarada anteriormente neste README é a [Mozilla Public License 2.0 (MPL-2.0)](https://mozilla.org/MPL/2.0/). O repositório não possui atualmente um arquivo LICENSE na raiz. Consulte a licença específica de cada aplicativo antes de reutilizar ou redistribuir seu código.
+O Linuxpert Apps e o código deste repositório seguem a **GNU General Public License v3.0 (GPLv3)**, a mesma licença adotada nos aplicativos do projeto.
+
+**Identificador SPDX:** `GPL-3.0-only`.
+
+A licença permite utilizar, estudar, modificar e redistribuir o software, respeitando suas condições, inclusive a preservação dos avisos de autoria e a disponibilização do código-fonte correspondente quando exigida pela GPLv3.
+
+A licença do software não concede automaticamente direitos de uso da marca, do nome ou do mascote Linuxpert Apps.
+
+Consulte o texto integral em [LICENSE](LICENSE) e a [página oficial da GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.html).
 
 ---
 
