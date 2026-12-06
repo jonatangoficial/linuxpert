@@ -1,153 +1,153 @@
-# 🐧 Linuxpert Apps
+<div align="center">
 
-<p align="center">
-  <strong>Aplicativos modernos, simples e úteis para Linux</strong><br>
-  Criados por <strong>Jonatan Luiz Gouvea</strong>, do canal <strong>Linuxpert</strong>.
-</p>
+# Linuxpert Apps
 
-<p align="center">
-  <a href="https://www.linuxpert.com.br/">🌐 Site oficial</a> •
-  <a href="https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/">▶️ YouTube</a> •
-  <a href="https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN">💬 Comunidade</a>
-</p>
+**Ferramentas para um Linux mais prático.**
 
-<br>
+Portfólio oficial de aplicativos desenvolvidos por **Jonatan Luiz Gouvea | Linuxpert**.
 
-## ✨ Sobre o projeto
+[**Acessar a loja de aplicativos →**](https://jonatangoficial.github.io/linuxpert/)
 
-O **Linuxpert Apps** é uma coleção de ferramentas criadas para facilitar tarefas do dia a dia, melhorar a experiência no sistema e tornar o **Linux mais prático, acessível e amigável para todos**.
+[Site oficial](https://www.linuxpert.com.br/) · [YouTube](https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/) · [Comunidade](https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN)
 
-Os aplicativos são pensados para usuários que querem resolver tarefas comuns de forma visual, simples e direta, sem depender tanto do terminal.
+**25 aplicativos no catálogo · 5 categorias · Interface modular**
 
-<br>
+</div>
 
-## 💙 Principais objetivos
+---
 
-- ✅ Facilitar o uso do Linux no dia a dia
-- ✅ Oferecer programas com interface simples e moderna
-- ✅ Ajudar iniciantes e usuários avançados
-- ✅ Resolver tarefas comuns com poucos cliques
-- ✅ Tornar o Linux mais prático e acessível
+## Conheça o Linuxpert Apps
 
-<br>
+O Linuxpert Apps reúne ferramentas para manutenção, personalização, produtividade e multimídia no Linux. O projeto busca simplificar tarefas comuns por meio de interfaces gráficas, tanto para quem está começando quanto para usuários experientes.
 
-## 🚀 Principais aplicativos
+Este repositório hospeda o catálogo web do projeto no GitHub Pages.
 
-| Aplicativo | Função |
-|---|---|
-| **Conversor de Vídeo** | Converte vídeos para formatos populares |
-| **Conversor de Áudio** | Converte músicas e arquivos de áudio |
-| **Conversor de Imagens** | Converte imagens para vários formatos |
-| **Linuxpert System Cleaner** | Ajuda na limpeza do sistema |
-| **GRUB Manager** | Facilita ajustes no GRUB |
-| **UEFI Manager** | Gerencia opções relacionadas ao boot UEFI |
-| **BIOS Reboot** | Reinicia diretamente para BIOS/UEFI |
-| **Instalador de Pacotes .deb** | Instala pacotes Debian/Ubuntu com interface |
-| **Instalador de AppImage** | Facilita o uso de aplicativos AppImage |
-| **Desinstalador de Programas** | Remove programas de forma simples |
-| **NVIDIA Checker** | Verifica informações da GPU NVIDIA |
-| **AMD GPU Checker** | Verifica informações da GPU AMD |
-| **Amplificador de Volume** | Aumenta o volume do sistema |
-| **Redutor de Ruído** | Ajuda a reduzir ruídos no áudio |
-| **USB Format** | Formata pendrives com facilidade |
-| **Atualizador do Sistema** | Facilita atualizações do Linux |
+## Novidades da loja — edição 2027
 
-<br>
+A versão **V6 Modular** apresenta uma experiência de descoberta inspirada nas centrais de software, com foco nos próprios aplicativos.
 
-## 📦 Formatos disponíveis
+| Recurso | Experiência |
+| :--- | :--- |
+| **Vitrine modular** | Aplicativos em destaque e coleções por categoria |
+| **Layout fluido** | Conteúdo projetado para aproveitar a largura de monitores ultrawide, desktops e notebooks, reorganizando-se em telas menores |
+| **Pesquisa instantânea** | Busca por nome, descrição e categoria |
+| **Navegação organizada** | Cinco categorias e páginas de informações |
+| **Grade e lista** | Alternância de visualização e ordenação alfabética |
+| **Páginas individuais** | Descrição, categoria, plataforma e botão Download |
+| **Temas claro e escuro** | Preferência visual salva localmente no navegador |
+| **Identidade Linuxpert** | Mascote oficial e ícones provisórios para o catálogo |
 
-Os aplicativos do **Linuxpert Apps** poderão ser disponibilizados em diferentes formatos, facilitando o uso em várias distribuições Linux.
+A interface foi desenvolvida em HTML, CSS e JavaScript puro, com CSS Grid, Flexbox e consultas de contêiner.
 
-| Formato | Descrição |
-|---|---|
-| **.deb** | Pacote para Debian, Ubuntu, Linux Mint, Zorin OS, Pop!_OS, KDE neon e derivados |
-| **AppImage** | Formato portátil que pode rodar em várias distribuições Linux sem instalação tradicional |
+## Catálogo de aplicativos
 
-<br>
+### Sistema · 8 aplicativos
 
-### 📦 GitHub Releases
+| Aplicativo | Finalidade |
+| :--- | :--- |
+| [Atualizador de Sistema](https://jonatangoficial.github.io/linuxpert/#app=updater) | Atualizar pacotes do Linux |
+| [BIOS Reboot](https://jonatangoficial.github.io/linuxpert/#app=bios-reboot) | Reiniciar para as configurações do firmware |
+| [Driver Manager](https://jonatangoficial.github.io/linuxpert/#app=driver-manager) | Gerenciar drivers |
+| [Login Automático](https://jonatangoficial.github.io/linuxpert/#app=auto-login) | Configurar a entrada automática na sessão |
+| [Desinstalador de Programas](https://jonatangoficial.github.io/linuxpert/#app=uninstall) | Remover programas instalados |
+| [GRUB Manager](https://jonatangoficial.github.io/linuxpert/#app=grub-manager) | Gerenciar opções do GRUB |
+| [Limpeza de Sistema](https://jonatangoficial.github.io/linuxpert/#app=cleaner) | Liberar espaço e remover arquivos desnecessários |
+| [UEFI Manager](https://jonatangoficial.github.io/linuxpert/#app=uefi-manager) | Gerenciar recursos e entradas UEFI |
 
-Também será possível no futuro baixar os arquivos diretamente pela aba **Releases** deste repositório.
+### Utilitários · 5 aplicativos
 
-Para pacotes `.deb`, instale com:
+| Aplicativo | Finalidade |
+| :--- | :--- |
+| [Multiboot](https://jonatangoficial.github.io/linuxpert/#app=multiboot) | Criar pendrives de inicialização com múltiplas ISOs |
+| [Sorteio](https://jonatangoficial.github.io/linuxpert/#app=sorteio) | Realizar sorteios |
+| [USB Formatter](https://jonatangoficial.github.io/linuxpert/#app=usb-format) | Formatar dispositivos USB |
+| [Assist](https://jonatangoficial.github.io/linuxpert/#app=assist) | Ferramenta de assistência |
+| [PyLauncher](https://jonatangoficial.github.io/linuxpert/#app=pylauncher) | Executar aplicativos Python |
+
+### Instaladores · 3 aplicativos
+
+| Aplicativo | Finalidade |
+| :--- | :--- |
+| [AppImage Manager](https://jonatangoficial.github.io/linuxpert/#app=appimage-manager) | Instalar e integrar AppImages |
+| [Instalador de Pacotes .deb](https://jonatangoficial.github.io/linuxpert/#app=deb-install) | Instalar pacotes DEB |
+| [Store](https://jonatangoficial.github.io/linuxpert/#app=store) | Explorar programas para Linux |
+
+### Personalização · 2 aplicativos
+
+| Aplicativo | Finalidade |
+| :--- | :--- |
+| [Instalador de Fontes](https://jonatangoficial.github.io/linuxpert/#app=fonts) | Instalar e gerenciar fontes |
+| [LED Teclado RGB](https://jonatangoficial.github.io/linuxpert/#app=keyboard-rgb) | Personalizar a iluminação de teclados compatíveis |
+
+### Multimídia · 7 aplicativos
+
+| Aplicativo | Finalidade |
+| :--- | :--- |
+| [Amplificador de Áudio](https://jonatangoficial.github.io/linuxpert/#app=volume) | Ajustar e amplificar o volume |
+| [Conversor de Áudio](https://jonatangoficial.github.io/linuxpert/#app=audio-converter) | Converter formatos de áudio |
+| [Conversor de Imagens](https://jonatangoficial.github.io/linuxpert/#app=image-converter) | Converter formatos de imagem |
+| [Conversor de Vídeo](https://jonatangoficial.github.io/linuxpert/#app=video-converter) | Converter formatos de vídeo |
+| [DaVinci Resolve Converter](https://jonatangoficial.github.io/linuxpert/#app=davinci-converter) | Preparar vídeos para edição |
+| [Media Player](https://jonatangoficial.github.io/linuxpert/#app=media-player) | Reproduzir áudio e vídeo |
+| [Redutor de Ruído](https://jonatangoficial.github.io/linuxpert/#app=noise-reducer) | Reduzir ruídos de gravações |
+
+## Download e instalação
+
+1. Abra a [loja Linuxpert Apps](https://jonatangoficial.github.io/linuxpert/).
+2. Escolha o aplicativo e clique em **Download**.
+3. Consulte as instruções, a disponibilidade e os requisitos do programa.
+
+> Os links individuais de download e os ícones definitivos serão cadastrados conforme a disponibilização de cada aplicativo. Enquanto isso, o botão Download direciona ao site Linuxpert. A presença no catálogo não significa que já exista um pacote publicado.
+
+### Formatos de distribuição
+
+- **DEB (.deb):** para distribuições compatíveis com esse formato, como Debian, Ubuntu e Linux Mint.
+- **AppImage:** formato portátil, sujeito aos requisitos de cada aplicativo.
+- **Shell (.sh):** quando disponibilizado pelo projeto.
+
+Exemplos de instalação, quando o arquivo correspondente estiver disponível:
 
 ```bash
 sudo apt install ./nome-do-pacote.deb
 ```
-
-Para arquivos `AppImage`, dê permissão de execução:
 
 ```bash
 chmod +x nome-do-app.AppImage
 ./nome-do-app.AppImage
 ```
 
-Depois disso, procure o aplicativo no menu do sistema ou execute o arquivo AppImage diretamente.
+A compatibilidade depende de cada programa, da distribuição, da arquitetura e das dependências. Consulte também a aba [Releases](https://github.com/jonatangoficial/linuxpert/releases) para verificar eventuais publicações.
 
-<br>
+## Desenvolvimento da loja
 
-## 🖥️ Compatibilidade
+A loja é estática e não exige servidor de aplicações ou instalação de frameworks.
 
-Os aplicativos são pensados principalmente para distribuições Linux baseadas em **Debian**, **Ubuntu** e derivados.
+- HTML5, CSS3 e JavaScript
+- GitHub Pages
+- Ícones SVG e mascote incorporado ao HTML
+- Navegação por URL e preferências locais
 
-Exemplos:
+Para visualizar o projeto localmente, abra o arquivo `index.html` no navegador.
 
-- Debian
-- Ubuntu
-- Linux Mint
-- Zorin OS
-- Pop!_OS
-- KDE neon
-- Outras distribuições compatíveis com `.deb` ou `AppImage`
+## Comunidade e suporte
 
-<br>
+- [Site Linuxpert](https://www.linuxpert.com.br/)
+- [Canal Linuxpert no YouTube](https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/)
+- [Comunidade no WhatsApp](https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN)
+- [Seja membro do canal](https://www.youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/join)
 
-## 💙 Para quem é o Linuxpert Apps?
+## Licença
 
-O **Linuxpert Apps** foi criado para quem quer usar o Linux de forma mais simples, bonita e prática.
+A licença declarada anteriormente neste README é a [Mozilla Public License 2.0 (MPL-2.0)](https://mozilla.org/MPL/2.0/). O repositório não possui atualmente um arquivo LICENSE na raiz. Consulte a licença específica de cada aplicativo antes de reutilizar ou redistribuir seu código.
 
-É ideal para:
+---
 
-- Usuários iniciantes no Linux
-- Pessoas que vieram do Windows
-- Criadores de conteúdo
-- Técnicos e entusiastas
-- Usuários que gostam de praticidade
-- Quem quer ferramentas visuais para tarefas comuns
+<div align="center">
 
-<br>
+**Linuxpert Apps · 2027**
 
-## 🔗 Links oficiais
+Desenvolvido por Jonatan Luiz Gouvea.
 
-- 🌐 **Site oficial:** https://www.linuxpert.com.br/
-- ▶️ **Canal no YouTube:** https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/
-- 💬 **Comunidade no WhatsApp:** https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN
-- ⭐ **Seja membro do canal:** https://www.youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/join
+[Explorar aplicativos](https://jonatangoficial.github.io/linuxpert/)
 
-<br>
-
-## 👨‍💻 Criador
-
-Projeto criado por **Jonatan Luiz Gouvea**  
-Canal **Linuxpert**
-
-Desenvolvido com foco em tornar o Linux mais simples, bonito e prático para todos.
-
-<br>
-
-## 📜 Licença
-
-Este projeto utiliza a licença **Mozilla Public License 2.0**.
-
-Consulte o arquivo `LICENSE` para mais informações.
-
-Link oficial da licença:
-
-**https://mozilla.org/MPL/2.0/**
-
-<br>
-
-<p align="center">
-  <strong>🐧 Linuxpert Apps</strong><br>
-  Ferramentas modernas para deixar o Linux mais fácil, prático e acessível.
-</p>
+</div>
