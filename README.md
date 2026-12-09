@@ -1,210 +1,119 @@
 <div align="center">
 
-<img src="assets/linuxpert.png" width="170" alt="Mascote Linuxpert">
+<img src="assets/linuxpert.png" width="156" alt="Mascote Linuxpert">
 
-# LINUXPERT APPS 2027
+# Linuxpert Apps
 
-### Seu Linux. Mais simples, mais completo.
+**Edição 2027**
 
-Aplicativos gráficos para transformar a experiência de usar Linux.
+Ferramentas para o seu Linux, do sistema à criação de conteúdo.
 
-[![Acessar loja](https://img.shields.io/badge/EXPLORAR%20A%20LOJA-1764c0?style=for-the-badge&logo=linux&logoColor=white)](https://jonatangoficial.github.io/linuxpert/)
-[![YouTube](https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/)
-[![Site](https://img.shields.io/badge/SITE%20OFICIAL-334155?style=for-the-badge)](https://www.linuxpert.com.br/)
+[![Explorar a loja](https://img.shields.io/badge/Explorar_a_loja-0056B3?style=for-the-badge&logo=linux&logoColor=white)](https://jonatangoficial.github.io/linuxpert/)
 
-<table align="center">
-<tr>
-<td align="center" width="33%"><h2>25</h2>Aplicativos</td>
-<td align="center" width="33%"><h2>5</h2>Categorias</td>
-<td align="center" width="33%"><h2>3</h2>Formatos previstos</td>
-</tr>
-</table>
+**25 aplicativos** &nbsp; / &nbsp; **5 categorias** &nbsp; / &nbsp; **3 formatos previstos**
 
-[Catálogo](#catálogo-de-aplicativos) · [Instalação](#instalação) · [Comunidade](#comunidade-e-suporte) · [Licença](#licença)
+[Aplicativos](#aplicativos) &nbsp;·&nbsp; [Instalação](#instalação) &nbsp;·&nbsp; [Comunidade](#comunidade-e-suporte) &nbsp;·&nbsp; [Licença](#licença)
 
 </div>
 
----
+## Aplicativos
 
-## Catálogo de aplicativos
+Escolha uma ferramenta. Cada ícone e nome leva diretamente à página do aplicativo.
 
-Explore os ícones para conhecer cada programa na loja oficial.
+### Sistema
 
-### 🖥️ Sistema
+Manutenção, drivers e inicialização.
 
-<table align="center">
-<tr>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=updater"><img src="assets/icons/updater.svg" width="86" height="86" alt="Atualizador de Sistema"><br><strong>Atualizador de Sistema</strong></a><br>
-<sub>Atualize o Linux</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=bios-reboot"><img src="assets/icons/bios-reboot.webp" width="86" height="86" alt="BIOS Reboot"><br><strong>BIOS Reboot</strong></a><br>
-<sub>Acesso ao firmware</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=driver-manager"><img src="assets/icons/driver-manager.svg" width="86" height="86" alt="Driver Manager"><br><strong>Driver Manager</strong></a><br>
-<sub>Gerencie drivers</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=auto-login"><img src="assets/icons/auto-login.svg" width="86" height="86" alt="Login Automático"><br><strong>Login Automático</strong></a><br>
-<sub>Entrada automática</sub><br><br>
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=uninstall"><img src="assets/icons/uninstall.svg" width="86" height="86" alt="Desinstalador de Programas"><br><strong>Desinstalador de Programas</strong></a><br>
-<sub>Remova programas</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=grub-manager"><img src="assets/icons/grub-manager.svg" width="86" height="86" alt="GRUB Manager"><br><strong>GRUB Manager</strong></a><br>
-<sub>Gerencie o GRUB</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=cleaner"><img src="assets/icons/cleaner.svg" width="86" height="86" alt="Limpeza de Sistema"><br><strong>Limpeza de Sistema</strong></a><br>
-<sub>Libere espaço</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=uefi-manager"><img src="assets/icons/uefi-manager.svg" width="86" height="86" alt="UEFI Manager"><br><strong>UEFI Manager</strong></a><br>
-<sub>Gerencie o boot UEFI</sub><br><br>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=updater"><img src="assets/icons/updater.svg" width="82" height="82" alt="Atualizador de Sistema" title="Atualizador de Sistema"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=bios-reboot"><img src="assets/icons/bios-reboot.webp" width="82" height="82" alt="BIOS Reboot" title="BIOS Reboot"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=driver-manager"><img src="assets/icons/driver-manager.svg" width="82" height="82" alt="Driver Manager" title="Driver Manager"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=auto-login"><img src="assets/icons/auto-login.svg" width="82" height="82" alt="Login Automático" title="Login Automático"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=uninstall"><img src="assets/icons/uninstall.svg" width="82" height="82" alt="Desinstalador de Programas" title="Desinstalador de Programas"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=grub-manager"><img src="assets/icons/grub-manager.svg" width="82" height="82" alt="GRUB Manager" title="GRUB Manager"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=cleaner"><img src="assets/icons/cleaner.svg" width="82" height="82" alt="Limpeza de Sistema" title="Limpeza de Sistema"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=uefi-manager"><img src="assets/icons/uefi-manager.svg" width="82" height="82" alt="UEFI Manager" title="UEFI Manager"></a>
+</p>
 
-### 🛠️ Utilitários
+<p align="center"><a href="https://jonatangoficial.github.io/linuxpert/#app=updater">Atualizador de Sistema</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=bios-reboot">BIOS Reboot</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=driver-manager">Driver Manager</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=auto-login">Login Automático</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=uninstall">Desinstalador de Programas</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=grub-manager">GRUB Manager</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=cleaner">Limpeza de Sistema</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=uefi-manager">UEFI Manager</a></p>
 
-<table align="center">
-<tr>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=multiboot"><img src="assets/icons/multiboot.svg" width="86" height="86" alt="Multiboot"><br><strong>Multiboot</strong></a><br>
-<sub>Pendrive com múltiplos sistemas</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=sorteio"><img src="assets/icons/sorteio.svg" width="86" height="86" alt="Sorteio"><br><strong>Sorteio</strong></a><br>
-<sub>Sorteios interativos</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=usb-format"><img src="assets/icons/usb-format.svg" width="86" height="86" alt="USB Formatter"><br><strong>USB Formatter</strong></a><br>
-<sub>Formate pendrives</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=assist"><img src="assets/icons/assist.svg" width="86" height="86" alt="Assist"><br><strong>Assist</strong></a><br>
-<sub>Assistência Linuxpert</sub><br><br>
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=pylauncher"><img src="assets/icons/pylauncher.svg" width="86" height="86" alt="PyLauncher"><br><strong>PyLauncher</strong></a><br>
-<sub>Execute scripts Python</sub><br><br>
-</td>
-<td colspan="3"></td>
-</tr>
-</table>
+### Utilitários
 
-### 📦 Instaladores
+Ferramentas práticas para o dia a dia.
 
-<table align="center">
-<tr>
-<td align="center" valign="middle" width="33%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=appimage-manager"><img src="assets/icons/appimage-manager.svg" width="86" height="86" alt="AppImage Manager"><br><strong>AppImage Manager</strong></a><br>
-<sub>Integre AppImages</sub><br><br>
-</td>
-<td align="center" valign="middle" width="33%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=deb-install"><img src="assets/icons/deb-install.svg" width="86" height="86" alt="Instalador de Pacotes .deb"><br><strong>Instalador de Pacotes .deb</strong></a><br>
-<sub>Instale pacotes DEB</sub><br><br>
-</td>
-<td align="center" valign="middle" width="33%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=store"><img src="assets/icons/store.svg" width="86" height="86" alt="Store"><br><strong>Store</strong></a><br>
-<sub>Central de aplicativos</sub><br><br>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=multiboot"><img src="assets/icons/multiboot.svg" width="82" height="82" alt="Multiboot" title="Multiboot"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=sorteio"><img src="assets/icons/sorteio.svg" width="82" height="82" alt="Sorteio" title="Sorteio"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=usb-format"><img src="assets/icons/usb-format.svg" width="82" height="82" alt="USB Formatter" title="USB Formatter"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=assist"><img src="assets/icons/assist.svg" width="82" height="82" alt="Assist" title="Assist"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=pylauncher"><img src="assets/icons/pylauncher.svg" width="82" height="82" alt="PyLauncher" title="PyLauncher"></a>
+</p>
 
-### 🎨 Personalização
+<p align="center"><a href="https://jonatangoficial.github.io/linuxpert/#app=multiboot">Multiboot</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=sorteio">Sorteio</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=usb-format">USB Formatter</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=assist">Assist</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=pylauncher">PyLauncher</a></p>
 
-<table align="center">
-<tr>
-<td align="center" valign="middle" width="50%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=fonts"><img src="assets/icons/fonts.svg" width="86" height="86" alt="Instalador de Fontes"><br><strong>Instalador de Fontes</strong></a><br>
-<sub>Gerencie fontes</sub><br><br>
-</td>
-<td align="center" valign="middle" width="50%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=keyboard-rgb"><img src="assets/icons/keyboard-rgb.svg" width="86" height="86" alt="LED Teclado RGB"><br><strong>LED Teclado RGB</strong></a><br>
-<sub>Iluminação do teclado</sub><br><br>
-</td>
-</tr>
-</table>
+### Instaladores
 
-### 🎬 Multimídia
+Gerencie e instale seus aplicativos.
 
-<table align="center">
-<tr>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=volume"><img src="assets/icons/volume.svg" width="86" height="86" alt="Amplificador de Áudio"><br><strong>Amplificador de Áudio</strong></a><br>
-<sub>Amplifique o volume</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=audio-converter"><img src="assets/icons/audio-converter.svg" width="86" height="86" alt="Conversor de Áudio"><br><strong>Conversor de Áudio</strong></a><br>
-<sub>Converta áudio</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=image-converter"><img src="assets/icons/image-converter.svg" width="86" height="86" alt="Conversor de Imagens"><br><strong>Conversor de Imagens</strong></a><br>
-<sub>Converta imagens</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=video-converter"><img src="assets/icons/video-converter.svg" width="86" height="86" alt="Conversor de Vídeo"><br><strong>Conversor de Vídeo</strong></a><br>
-<sub>Converta vídeos</sub><br><br>
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=davinci-converter"><img src="assets/icons/davinci-converter.svg" width="86" height="86" alt="DaVinci Resolve Converter"><br><strong>DaVinci Resolve Converter</strong></a><br>
-<sub>Vídeos prontos para edição</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=media-player"><img src="assets/icons/media-player.svg" width="86" height="86" alt="Media Player"><br><strong>Media Player</strong></a><br>
-<sub>Reproduza suas mídias</sub><br><br>
-</td>
-<td align="center" valign="middle" width="25%">
-<a href="https://jonatangoficial.github.io/linuxpert/#app=noise-reducer"><img src="assets/icons/noise-reducer.svg" width="86" height="86" alt="Redutor de Ruído"><br><strong>Redutor de Ruído</strong></a><br>
-<sub>Reduza ruídos de áudio</sub><br><br>
-</td>
-<td colspan="1"></td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=appimage-manager"><img src="assets/icons/appimage-manager.svg" width="82" height="82" alt="AppImage Manager" title="AppImage Manager"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=deb-install"><img src="assets/icons/deb-install.svg" width="82" height="82" alt="Instalador de Pacotes .deb" title="Instalador de Pacotes .deb"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=store"><img src="assets/icons/store.svg" width="82" height="82" alt="Store" title="Store"></a>
+</p>
+
+<p align="center"><a href="https://jonatangoficial.github.io/linuxpert/#app=appimage-manager">AppImage Manager</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=deb-install">Instalador de Pacotes .deb</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=store">Store</a></p>
+
+### Personalização
+
+Ajuste o Linux ao seu estilo.
+
+<p align="center">
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=fonts"><img src="assets/icons/fonts.svg" width="82" height="82" alt="Instalador de Fontes" title="Instalador de Fontes"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=keyboard-rgb"><img src="assets/icons/keyboard-rgb.svg" width="82" height="82" alt="LED Teclado RGB" title="LED Teclado RGB"></a>
+</p>
+
+<p align="center"><a href="https://jonatangoficial.github.io/linuxpert/#app=fonts">Instalador de Fontes</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=keyboard-rgb">LED Teclado RGB</a></p>
+
+### Multimídia
+
+Crie, converta e reproduza suas mídias.
+
+<p align="center">
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=volume"><img src="assets/icons/volume.svg" width="82" height="82" alt="Amplificador de Áudio" title="Amplificador de Áudio"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=audio-converter"><img src="assets/icons/audio-converter.svg" width="82" height="82" alt="Conversor de Áudio" title="Conversor de Áudio"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=image-converter"><img src="assets/icons/image-converter.svg" width="82" height="82" alt="Conversor de Imagens" title="Conversor de Imagens"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=video-converter"><img src="assets/icons/video-converter.svg" width="82" height="82" alt="Conversor de Vídeo" title="Conversor de Vídeo"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=davinci-converter"><img src="assets/icons/davinci-converter.svg" width="82" height="82" alt="DaVinci Resolve Converter" title="DaVinci Resolve Converter"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=media-player"><img src="assets/icons/media-player.svg" width="82" height="82" alt="Media Player" title="Media Player"></a>
+  <a href="https://jonatangoficial.github.io/linuxpert/#app=noise-reducer"><img src="assets/icons/noise-reducer.svg" width="82" height="82" alt="Redutor de Ruído" title="Redutor de Ruído"></a>
+</p>
+
+<p align="center"><a href="https://jonatangoficial.github.io/linuxpert/#app=volume">Amplificador de Áudio</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=audio-converter">Conversor de Áudio</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=image-converter">Conversor de Imagens</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=video-converter">Conversor de Vídeo</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=davinci-converter">DaVinci Resolve Converter</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=media-player">Media Player</a> &nbsp;·&nbsp; <a href="https://jonatangoficial.github.io/linuxpert/#app=noise-reducer">Redutor de Ruído</a></p>
 
 
 > [!NOTE]
-> Lançamentos progressivos. Aplicativos ainda não publicados exibem **Em breve** no botão Download.
-
----
+> Os lançamentos serão liberados progressivamente. Aplicativos ainda não publicados exibem **Em breve** no botão Download.
 
 ## Instalação
 
-<div align="center">
+<p align="center">
+  <strong>01 · Escolha</strong> &nbsp; → &nbsp; <strong>02 · Baixe</strong> &nbsp; → &nbsp; <strong>03 · Instale</strong>
+</p>
 
-<table>
-<tr>
-<td align="center" width="33%"><h2>01</h2><strong>Escolha</strong><br><sub>Encontre seu aplicativo na loja.</sub></td>
-<td align="center" width="33%"><h2>02</h2><strong>Baixe</strong><br><sub>Selecione um pacote disponível.</sub></td>
-<td align="center" width="33%"><h2>03</h2><strong>Instale</strong><br><sub>Siga o guia do formato.</sub></td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/Flatpak-4A90D9?style=for-the-badge&logo=flatpak&logoColor=white" alt="Flatpak">
+  <img src="https://img.shields.io/badge/DEB-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="DEB">
+  <img src="https://img.shields.io/badge/AppImage-0056B3?style=for-the-badge" alt="AppImage">
+</p>
 
-![Flatpak](https://img.shields.io/badge/Flatpak-4A90D9?style=for-the-badge&logo=flatpak&logoColor=white)
-![DEB](https://img.shields.io/badge/DEB-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![AppImage](https://img.shields.io/badge/AppImage-3978C2?style=for-the-badge)
+Formatos previstos: Flatpak, DEB e AppImage. A disponibilidade e a compatibilidade variam conforme o aplicativo, a distribuição, a arquitetura e as dependências.
 
-**Formatos previstos**
-
-[![Guia de instalação](https://img.shields.io/badge/COMO%20INSTALAR-1764c0?style=for-the-badge)](https://jonatangoficial.github.io/linuxpert/#pagina=instalar)
-
-</div>
+[**Consultar o guia de instalação →**](https://jonatangoficial.github.io/linuxpert/#pagina=instalar) &nbsp;·&nbsp; [Releases](https://github.com/jonatangoficial/linuxpert/releases)
 
 <details>
-<summary><strong>Comandos e compatibilidade</strong></summary>
+<summary>Comandos de instalação</summary>
 
-Quando os pacotes forem disponibilizados:
+Quando os respectivos arquivos estiverem disponíveis:
 
 ```bash
 # Flatpak
@@ -218,39 +127,33 @@ chmod +x nome-do-app.AppImage
 ./nome-do-app.AppImage
 ```
 
-A compatibilidade depende da distribuição, arquitetura e dependências. Publicação no Flathub ainda não confirmada. Consulte as [Releases](https://github.com/jonatangoficial/linuxpert/releases).
+A publicação no Flathub ainda não foi confirmada.
 
 </details>
 
-## Uma loja inteligente
+## Uma loja que acompanha a comunidade
 
-<table>
-<tr><td align="center" width="50%"><h3>🏆 Destaque automático</h3>O aplicativo mais baixado assume a vitrine.</td><td align="center" width="50%"><h3>📊 Popularidade</h3>Ranking baseado nos downloads registrados.</td></tr>
-<tr><td align="center"><h3>🔎 Pesquisa instantânea</h3>Encontre aplicativos rapidamente.</td><td align="center"><h3>◐ Claro e escuro</h3>Escolha o visual da sua preferência.</td></tr>
-</table>
+**Descubra. Pesquise. Personalize.**
 
-O GitHub Actions está configurado para coletar downloads de pacotes elegíveis das Releases a cada hora. Sem dados positivos, o Multiboot permanece em destaque. A coleta depende de lançamentos e execuções bem-sucedidas; não contabiliza visitantes únicos.
+O catálogo reúne pesquisa instantânea, navegação por categorias, visualização em grade ou lista e temas claro e escuro. O destaque principal acompanha o aplicativo mais baixado quando há estatísticas disponíveis.
+
+A coleta de downloads de pacotes elegíveis das GitHub Releases está configurada para execução horária via GitHub Actions. Enquanto não houver dados positivos, o Multiboot permanece em destaque. As estatísticas dependem de lançamentos e execuções bem-sucedidas e não representam visitantes únicos.
 
 <details>
-<summary><strong>Tecnologia e desenvolvimento</strong></summary>
+<summary>Tecnologia e desenvolvimento</summary>
 
-Este repositório hospeda o catálogo web, não necessariamente o código-fonte de todos os aplicativos.
-
-HTML5, CSS3, JavaScript, GitHub Pages e GitHub Actions. Os ícones oficiais ficam em `assets/icons/`. Utilize um servidor HTTP local para testar o carregamento das estatísticas.
+Este repositório hospeda o catálogo web, não necessariamente o código-fonte de todos os aplicativos. A loja utiliza HTML5, CSS3, JavaScript, GitHub Pages e GitHub Actions. Ícones em `assets/icons/`. Utilize um servidor HTTP local para testar as estatísticas.
 
 </details>
-
----
 
 ## Comunidade e suporte
 
-<div align="center">
-
-[![WhatsApp](https://img.shields.io/badge/COMUNIDADE-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN)
-[![YouTube](https://img.shields.io/badge/CANAL%20LINUXPERT-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/)
-[![Membros](https://img.shields.io/badge/SEJA%20MEMBRO-1764c0?style=for-the-badge)](https://www.youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/join)
-
-</div>
+<p align="center">
+<a href="https://www.linuxpert.com.br/">Site oficial</a> &nbsp;·&nbsp;
+<a href="https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/">YouTube</a> &nbsp;·&nbsp;
+<a href="https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN">Comunidade WhatsApp</a> &nbsp;·&nbsp;
+<a href="https://www.youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/join">Seja membro</a>
+</p>
 
 ## Licença
 
@@ -264,11 +167,7 @@ A licença do software não concede automaticamente direitos de uso da marca, do
 
 Consulte o texto integral em [LICENSE](LICENSE) e a [página oficial da GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.html).
 
----
-
 <div align="center">
-
-<img src="assets/linuxpert.png" width="72" alt="Linuxpert">
 
 **Linuxpert Apps · 2027**
 
