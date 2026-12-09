@@ -1,150 +1,195 @@
 <div align="center">
 
-<img src="assets/linuxpert.png" alt="Mascote oficial do Linuxpert" width="150">
+<img src="assets/linuxpert.png" alt="Mascote oficial Linuxpert" width="150">
 
-# Linuxpert Apps
+# Linuxpert Apps 2027
 
-**Ferramentas para um Linux mais prático.**
+**Seu Linux. Mais simples, mais completo.**
 
-Portfólio oficial de aplicativos desenvolvidos por **Jonatan Luiz Gouvea | Linuxpert**.
+Uma coleção de aplicativos gráficos para manutenção, produtividade, personalização e multimídia.
 
-[**Acessar a loja de aplicativos →**](https://jonatangoficial.github.io/linuxpert/)
+[![Acessar loja](https://img.shields.io/badge/EXPLORAR_APLICATIVOS-1764c0?style=for-the-badge&logo=linux&logoColor=white)](https://jonatangoficial.github.io/linuxpert/)
+
+![Aplicativos](https://img.shields.io/badge/Aplicativos-25-1764c0?style=flat-square)
+![Categorias](https://img.shields.io/badge/Categorias-5-1764c0?style=flat-square)
+[![Licença](https://img.shields.io/badge/Licença-GPLv3-218739?style=flat-square)](LICENSE)
 
 [Site oficial](https://www.linuxpert.com.br/) · [YouTube](https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/) · [Comunidade](https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN)
-
-**25 aplicativos no catálogo · 5 categorias · Interface modular**
-
-Formatos previstos: **Flatpak · DEB · AppImage**
 
 </div>
 
 ---
 
-## Conheça o Linuxpert Apps
+## Conheça o projeto
 
-O Linuxpert Apps reúne ferramentas para manutenção, personalização, produtividade e multimídia no Linux. O projeto busca simplificar tarefas comuns por meio de interfaces gráficas, tanto para quem está começando quanto para usuários experientes.
+Desenvolvido por **Jonatan Luiz Gouvea | Linuxpert**, o Linuxpert Apps reúne ferramentas gráficas para facilitar o uso do Linux, desde tarefas básicas até gerenciamento do sistema e produção de conteúdo.
 
-Este repositório hospeda o catálogo web do projeto no GitHub Pages.
-
-## Novidades da loja — edição 2027
-
-A versão **V6 Modular** apresenta uma experiência de descoberta inspirada nas centrais de software, com foco nos próprios aplicativos.
-
-| Recurso | Experiência |
-| :--- | :--- |
-| **Vitrine modular** | Aplicativos em destaque e coleções por categoria |
-| **Layout fluido** | Conteúdo projetado para aproveitar a largura de monitores ultrawide, desktops e notebooks, reorganizando-se em telas menores |
-| **Pesquisa instantânea** | Busca por nome, descrição e categoria |
-| **Navegação organizada** | Cinco categorias e páginas de informações |
-| **Grade e lista** | Alternância de visualização e ordenação alfabética |
-| **Páginas individuais** | Descrição, categoria, plataforma e botão Download com aviso de lançamento para aplicativos ainda indisponíveis |
-| **Temas claro e escuro** | Preferência visual salva localmente no navegador |
-| **Identidade Linuxpert** | Mascote oficial e ícones originais dos aplicativos, com provisórios apenas onde ainda faltam arquivos |
-
-A interface foi desenvolvida em HTML, CSS e JavaScript puro, com CSS Grid, Flexbox e consultas de contêiner.
+> **Lançamento progressivo:** os aplicativos serão disponibilizados individualmente. Enquanto um programa não estiver publicado, a loja exibirá **Em breve** no botão Download.
 
 ## Catálogo de aplicativos
 
+Clique no ícone ou no nome de qualquer aplicativo para conhecer sua página na loja.
+
 ### Sistema · 8 aplicativos
 
-| Aplicativo | Finalidade |
-| :--- | :--- |
-| [Atualizador de Sistema](https://jonatangoficial.github.io/linuxpert/#app=updater) | Atualizar pacotes do Linux |
-| [BIOS Reboot](https://jonatangoficial.github.io/linuxpert/#app=bios-reboot) | Reiniciar para as configurações do firmware |
-| [Driver Manager](https://jonatangoficial.github.io/linuxpert/#app=driver-manager) | Gerenciar drivers |
-| [Login Automático](https://jonatangoficial.github.io/linuxpert/#app=auto-login) | Configurar a entrada automática na sessão |
-| [Desinstalador de Programas](https://jonatangoficial.github.io/linuxpert/#app=uninstall) | Remover programas instalados |
-| [GRUB Manager](https://jonatangoficial.github.io/linuxpert/#app=grub-manager) | Gerenciar opções do GRUB |
-| [Limpeza de Sistema](https://jonatangoficial.github.io/linuxpert/#app=cleaner) | Liberar espaço e remover arquivos desnecessários |
-| [UEFI Manager](https://jonatangoficial.github.io/linuxpert/#app=uefi-manager) | Gerenciar recursos e entradas UEFI |
+Manutenção, inicialização e gerenciamento do Linux.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=updater"><img src="assets/icons/updater.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=updater">Atualizador de Sistema</a></strong><br><sub>Atualize os pacotes e mantenha o Linux em dia.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=bios-reboot"><img src="assets/icons/bios-reboot.webp" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=bios-reboot">BIOS Reboot</a></strong><br><sub>Reinicie diretamente nas configurações do firmware.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=driver-manager"><img src="assets/icons/driver-manager.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=driver-manager">Driver Manager</a></strong><br><sub>Gerencie os drivers do seu computador.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=auto-login"><img src="assets/icons/auto-login.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=auto-login">Login Automático</a></strong><br><sub>Configure a entrada automática na sessão.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=uninstall"><img src="assets/icons/uninstall.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=uninstall">Desinstalador de Programas</a></strong><br><sub>Encontre e remova programas instalados.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=grub-manager"><img src="assets/icons/grub-manager.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=grub-manager">GRUB Manager</a></strong><br><sub>Gerencie as opções de inicialização do GRUB.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=cleaner"><img src="assets/icons/cleaner.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=cleaner">Limpeza de Sistema</a></strong><br><sub>Remova arquivos desnecessários e libere espaço.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=uefi-manager"><img src="assets/icons/uefi-manager.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=uefi-manager">UEFI Manager</a></strong><br><sub>Gerencie recursos e entradas de inicialização UEFI.</sub></td>
+</tr>
+</table>
+
+[Explorar sistema →](https://jonatangoficial.github.io/linuxpert/#categoria=SYSTEM)
 
 ### Utilitários · 5 aplicativos
 
-| Aplicativo | Finalidade |
-| :--- | :--- |
-| [Multiboot](https://jonatangoficial.github.io/linuxpert/#app=multiboot) | Criar pendrives de inicialização com múltiplas ISOs |
-| [Sorteio](https://jonatangoficial.github.io/linuxpert/#app=sorteio) | Realizar sorteios |
-| [USB Formatter](https://jonatangoficial.github.io/linuxpert/#app=usb-format) | Formatar dispositivos USB |
-| [Assist](https://jonatangoficial.github.io/linuxpert/#app=assist) | Ferramenta de assistência |
-| [PyLauncher](https://jonatangoficial.github.io/linuxpert/#app=pylauncher) | Executar aplicativos Python |
+Ferramentas práticas para tarefas do dia a dia.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=multiboot"><img src="assets/icons/multiboot.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=multiboot">Multiboot</a></strong><br><sub>Crie pendrives de inicialização com múltiplas ISOs.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=sorteio"><img src="assets/icons/sorteio.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=sorteio">Sorteio</a></strong><br><sub>Realize sorteios de forma simples e visual.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=usb-format"><img src="assets/icons/usb-format.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=usb-format">USB Formatter</a></strong><br><sub>Formate dispositivos USB em diferentes sistemas de arquivos.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=assist"><img src="assets/icons/assist.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=assist">Assist</a></strong><br><sub>Ferramenta de assistência do portfólio.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=pylauncher"><img src="assets/icons/pylauncher.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=pylauncher">PyLauncher</a></strong><br><sub>Ferramenta de execução de aplicativos Python.</sub></td>
+<td width="50%"></td>
+</tr>
+</table>
+
+[Explorar utilitários →](https://jonatangoficial.github.io/linuxpert/#categoria=UTILITIES)
 
 ### Instaladores · 3 aplicativos
 
-| Aplicativo | Finalidade |
-| :--- | :--- |
-| [AppImage Manager](https://jonatangoficial.github.io/linuxpert/#app=appimage-manager) | Instalar e integrar AppImages |
-| [Instalador de Pacotes .deb](https://jonatangoficial.github.io/linuxpert/#app=deb-install) | Instalar pacotes DEB |
-| [Store](https://jonatangoficial.github.io/linuxpert/#app=store) | Explorar programas para Linux |
+Instale, organize e descubra aplicativos.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=appimage-manager"><img src="assets/icons/appimage-manager.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=appimage-manager">AppImage Manager</a></strong><br><sub>Instale e integre aplicativos AppImage.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=deb-install"><img src="assets/icons/deb-install.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=deb-install">Instalador de Pacotes .deb</a></strong><br><sub>Instale pacotes DEB em uma interface gráfica.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=store"><img src="assets/icons/store.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=store">Store</a></strong><br><sub>Explore e encontre programas para Linux.</sub></td>
+<td width="50%"></td>
+</tr>
+</table>
+
+[Explorar instaladores →](https://jonatangoficial.github.io/linuxpert/#categoria=INSTALLERS)
 
 ### Personalização · 2 aplicativos
 
-| Aplicativo | Finalidade |
-| :--- | :--- |
-| [Instalador de Fontes](https://jonatangoficial.github.io/linuxpert/#app=fonts) | Instalar e gerenciar fontes |
-| [LED Teclado RGB](https://jonatangoficial.github.io/linuxpert/#app=keyboard-rgb) | Personalizar a iluminação de teclados compatíveis |
+Ajuste o ambiente ao seu estilo.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=fonts"><img src="assets/icons/fonts.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=fonts">Instalador de Fontes</a></strong><br><sub>Instale e gerencie fontes no sistema.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=keyboard-rgb"><img src="assets/icons/keyboard-rgb.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=keyboard-rgb">LED Teclado RGB</a></strong><br><sub>Personalize a iluminação do teclado compatível.</sub></td>
+</tr>
+</table>
+
+[Explorar personalização →](https://jonatangoficial.github.io/linuxpert/#categoria=CUSTOMIZATION)
 
 ### Multimídia · 7 aplicativos
 
-| Aplicativo | Finalidade |
+Conversão, reprodução e tratamento de áudio e vídeo.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=volume"><img src="assets/icons/volume.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=volume">Amplificador de Áudio</a></strong><br><sub>Ajuste e amplifique o volume do áudio.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=audio-converter"><img src="assets/icons/audio-converter.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=audio-converter">Conversor de Áudio</a></strong><br><sub>Converta arquivos entre formatos de áudio.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=image-converter"><img src="assets/icons/image-converter.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=image-converter">Conversor de Imagens</a></strong><br><sub>Converta imagens para diferentes formatos.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=video-converter"><img src="assets/icons/video-converter.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=video-converter">Conversor de Vídeo</a></strong><br><sub>Converta arquivos de vídeo com praticidade.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=davinci-converter"><img src="assets/icons/davinci-converter.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=davinci-converter">DaVinci Resolve Converter</a></strong><br><sub>Prepare arquivos de vídeo para edição no DaVinci Resolve.</sub></td>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=media-player"><img src="assets/icons/media-player.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=media-player">Media Player</a></strong><br><sub>Reproduza seus arquivos de áudio e vídeo.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://jonatangoficial.github.io/linuxpert/#app=noise-reducer"><img src="assets/icons/noise-reducer.svg" width="48" height="48" alt=""></a><br><strong><a href="https://jonatangoficial.github.io/linuxpert/#app=noise-reducer">Redutor de Ruído</a></strong><br><sub>Reduza ruídos indesejados nas gravações.</sub></td>
+<td width="50%"></td>
+</tr>
+</table>
+
+[Explorar multimídia →](https://jonatangoficial.github.io/linuxpert/#categoria=MULTIMEDIA)
+
+---
+
+## Como baixar e instalar
+
+| 01 · Explore | 02 · Baixe | 03 · Instale |
+| :--- | :--- | :--- |
+| Abra a [loja oficial](https://jonatangoficial.github.io/linuxpert/) e escolha um aplicativo. | Clique em Download quando estiver disponível. | Siga as instruções correspondentes ao formato do pacote. |
+
+### Formatos previstos
+
+| Formato | Compatibilidade e instalação |
 | :--- | :--- |
-| [Amplificador de Áudio](https://jonatangoficial.github.io/linuxpert/#app=volume) | Ajustar e amplificar o volume |
-| [Conversor de Áudio](https://jonatangoficial.github.io/linuxpert/#app=audio-converter) | Converter formatos de áudio |
-| [Conversor de Imagens](https://jonatangoficial.github.io/linuxpert/#app=image-converter) | Converter formatos de imagem |
-| [Conversor de Vídeo](https://jonatangoficial.github.io/linuxpert/#app=video-converter) | Converter formatos de vídeo |
-| [DaVinci Resolve Converter](https://jonatangoficial.github.io/linuxpert/#app=davinci-converter) | Preparar vídeos para edição |
-| [Media Player](https://jonatangoficial.github.io/linuxpert/#app=media-player) | Reproduzir áudio e vídeo |
-| [Redutor de Ruído](https://jonatangoficial.github.io/linuxpert/#app=noise-reducer) | Reduzir ruídos de gravações |
+| **Flatpak** | Distribuições com suporte a Flatpak. Publicação no Flathub ainda não confirmada. |
+| **DEB** | Linux Mint, Ubuntu, Debian e sistemas compatíveis. |
+| **AppImage** | Executável portátil em distribuições compatíveis. |
 
-## Download e instalação
-
-1. Abra a [loja Linuxpert Apps](https://jonatangoficial.github.io/linuxpert/).
-2. Escolha o aplicativo e clique em **Download**.
-3. Consulte as instruções, a disponibilidade e os requisitos do programa.
-
-> Os links individuais de download serão cadastrados conforme a disponibilização de cada aplicativo. Os ícones oficiais são adicionados ao catálogo conforme são recebidos. Enquanto isso, os aplicativos sem link cadastrado exibem um aviso **Em breve!** ao clicar em Download. No momento, todos os 25 aplicativos aguardam lançamento. Cada download será liberado individualmente quando o aplicativo for publicado e possuir um link real; até lá, o botão exibirá o aviso. A presença no catálogo não significa que já exista um pacote publicado.
-
-### Formatos de distribuição previstos
-
-O Linuxpert Apps terá versões em **Flatpak, DEB e AppImage**, ampliando as opções de instalação em diferentes distribuições Linux.
-
-| Formato | Características |
-| :--- | :--- |
-| **Flatpak** | Distribuição de aplicativos em diferentes distribuições Linux, com isolamento e permissões ajustadas às necessidades de cada programa. |
-| **DEB (.deb)** | Pacotes para Debian, Ubuntu, Linux Mint e outras distribuições compatíveis. |
-| **AppImage (.AppImage)** | Aplicativos portáteis, normalmente sem necessidade de instalação tradicional. |
-
-A disponibilização será feita progressivamente, conforme a compatibilidade técnica e os requisitos de cada aplicativo. As versões Flatpak ainda não são anunciadas como publicadas no Flathub. Scripts Shell também poderão ser disponibilizados quando aplicável.
-
-Exemplos de instalação, quando o arquivo correspondente estiver disponível:
+Exemplos, quando os respectivos arquivos estiverem disponíveis:
 
 ```bash
+# Flatpak
+flatpak install --user ./nome-do-app.flatpak
+
+# DEB
 sudo apt install ./nome-do-pacote.deb
-```
 
-```bash
+# AppImage
 chmod +x nome-do-app.AppImage
 ./nome-do-app.AppImage
 ```
 
-A compatibilidade depende de cada programa, da distribuição, da arquitetura e das dependências. Consulte também a aba [Releases](https://github.com/jonatangoficial/linuxpert/releases) para verificar eventuais publicações.
+Consulte o [guia de instalação](https://jonatangoficial.github.io/linuxpert/#pagina=instalar) e as [Releases](https://github.com/jonatangoficial/linuxpert/releases). A compatibilidade depende da distribuição, arquitetura e dependências de cada aplicativo.
 
-## Desenvolvimento da loja
+## Uma loja que acompanha a comunidade
 
-A loja é estática e não exige servidor de aplicações ou instalação de frameworks.
+| Recurso | Como funciona |
+| :--- | :--- |
+| Destaque dinâmico | O aplicativo com mais downloads registrados assume o painel principal. |
+| Popularidade | Ranking e contagem baseados em downloads de pacotes elegíveis das GitHub Releases. |
+| Atualização automática | GitHub Actions configurado para coletar estatísticas a cada hora. |
+| Pesquisa instantânea | Encontre aplicativos pelo nome, descrição ou categoria. |
+| Temas claro e escuro | Preferência visual salva no navegador. |
+| Layout responsivo | Visualização em grade ou lista, adaptada a diferentes telas. |
 
-- HTML5, CSS3 e JavaScript
-- GitHub Pages
-- Ícones SVG oficiais em `assets/icons/` e mascote incorporado ao HTML
-- Navegação por URL e preferências locais
+Enquanto não houver dados positivos, o Multiboot permanece como destaque padrão. As estatísticas dependem da publicação dos pacotes e da execução bem-sucedida da automação; não representam visitantes únicos.
 
-Para visualizar o projeto localmente, abra o arquivo `index.html` no navegador.
+## Desenvolvimento
+
+Este repositório hospeda o **catálogo web**, não necessariamente o código-fonte de todos os aplicativos.
+
+- HTML5, CSS3 e JavaScript puro.
+- GitHub Pages para hospedagem.
+- GitHub Actions para coleta de estatísticas.
+- Ícones oficiais em `assets/icons/`.
+
+Abra `index.html` para explorar a interface localmente. Para testar o carregamento de estatísticas, utilize um servidor HTTP local.
 
 ## Comunidade e suporte
 
-- [Site Linuxpert](https://www.linuxpert.com.br/)
-- [Canal Linuxpert no YouTube](https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/)
-- [Comunidade no WhatsApp](https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN)
-- [Seja membro do canal](https://www.youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/join)
+[Site Linuxpert](https://www.linuxpert.com.br/) · [Canal no YouTube](https://youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/) · [Comunidade WhatsApp](https://chat.whatsapp.com/JJgyuPqjNnwGPAN3EixTHN) · [Seja membro](https://www.youtube.com/channel/UCQn7aGarXKmLre37QuVN-3w/join)
 
 ## Licença
 
@@ -166,6 +211,6 @@ Consulte o texto integral em [LICENSE](LICENSE) e a [página oficial da GNU GPLv
 
 Desenvolvido por Jonatan Luiz Gouvea.
 
-[Explorar aplicativos](https://jonatangoficial.github.io/linuxpert/)
+[Voltar à loja de aplicativos](https://jonatangoficial.github.io/linuxpert/)
 
 </div>
