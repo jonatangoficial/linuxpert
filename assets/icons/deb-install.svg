@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1254 1254">
+<title>Linuxpert Instalador de pacotes .deb</title>
+<defs>
+ <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f92b82"/><stop offset=".35" stop-color="#ed1973"/><stop offset=".8" stop-color="#fc69a7"/><stop offset="1" stop-color="#f99ac8"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffbbda"/><stop offset=".35" stop-color="#fa408c"/><stop offset="1" stop-color="#d81c70"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".68"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="arrow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fbc0df"/><stop offset="1" stop-color="#ffe5f3"/></linearGradient>
+ <linearGradient id="label" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f6eff3"/></linearGradient>
+ <clipPath id="clip"><rect x="205" y="145" width="835" height="966" rx="158"/></clipPath>
+</defs>
+<rect x="205" y="145" width="835" height="966" rx="158" fill="url(#edge)"/>
+<rect x="218" y="158" width="809" height="937" rx="145" fill="url(#box)"/>
+<g clip-path="url(#clip)">
+ <path d="M224 279 Q224 168 368 163 H884 Q1003 163 1024 270 Q626 139 224 279Z" fill="url(#shine)"/>
+ <rect x="586" y="145" width="74" height="966" fill="#ffd3e7" opacity=".3"/>
+ <path d="M533 145 H714 V509 H804 Q829 509 815 532 L639 829 Q624 852 608 829 L429 532 Q415 509 440 509 H533Z" fill="url(#arrow)" stroke="#ffe7f4" stroke-width="3" stroke-linejoin="round"/>
+ <rect x="287" y="818" width="252" height="147" rx="15" fill="url(#label)"/>
+ <g fill="#505050"><rect x="311" y="853" width="35" height="77"/><rect x="366" y="853" width="19" height="77"/><rect x="404" y="853" width="36" height="77"/><rect x="459" y="853" width="18" height="77"/><rect x="496" y="853" width="18" height="77"/></g>
+ <path d="M866 1033 C786 1029 720 977 724 882 C728 804 787 750 856 755 C923 760 965 809 954 869 C947 917 908 948 868 942 C834 938 808 911 811 880 C812 852 832 830 858 829 C877 829 890 840 897 853 C884 837 868 833 853 840 C831 849 816 871 824 894 C832 922 860 934 885 923 C923 907 940 872 926 831 C912 794 880 776 846 779 C786 782 745 829 742 886 C736 956 787 1014 866 1033Z" fill="#ce0050"/>
+</g>
+</svg>

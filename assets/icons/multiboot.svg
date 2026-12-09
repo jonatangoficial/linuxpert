@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1254 1254">
+<title>Linuxpert Multiboot</title>
+<defs>
+  <linearGradient id="metal" x1="0.15" y1="0" x2="0.85" y2="1"><stop stop-color="#f1f4fa"/><stop offset=".45" stop-color="#c3ccdd"/><stop offset="1" stop-color="#869db9"/></linearGradient>
+  <linearGradient id="metalEdge" x2=".8" y2="1"><stop stop-color="#fafcff"/><stop offset=".45" stop-color="#b8c6dc"/><stop offset="1" stop-color="#526781"/></linearGradient>
+  <linearGradient id="light" x1=".15" y1="0" x2=".85" y2="1"><stop stop-color="#f4f7ff"/><stop offset=".45" stop-color="#dce6f8"/><stop offset="1" stop-color="#9eb9e9"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#0797eb"/><stop offset=".45" stop-color="#0867d2"/><stop offset="1" stop-color="#0645b9"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f9fcff"/><stop offset=".42" stop-color="#7aa2d6"/><stop offset="1" stop-color="#003a9a"/></linearGradient>
+  <linearGradient id="rim" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#dce8fb"/><stop offset="1" stop-color="#8cc3ed"/></linearGradient>
+  <radialGradient id="badge" cx=".36" cy=".2" r=".91"><stop stop-color="#28c5fa"/><stop offset=".28" stop-color="#087fe4"/><stop offset=".65" stop-color="#0342b2"/><stop offset=".82" stop-color="#0058d4"/><stop offset="1" stop-color="#00a4f4"/></radialGradient>
+  <linearGradient id="hole" x2="0" y2="1"><stop stop-color="#172334"/><stop offset="1" stop-color="#34465d"/></linearGradient>
+  <linearGradient id="white" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf1f8"/></linearGradient>
+  <clipPath id="body"><rect x="280" y="341" width="668" height="847" rx="130"/></clipPath>
+</defs>
+<rect x="370" y="57" width="484" height="390" rx="85" fill="url(#metalEdge)" stroke="#788ba3" stroke-width="5"/>
+<rect x="382" y="70" width="460" height="374" rx="74" fill="url(#metal)" stroke="#d9e2ef" stroke-width="5"/>
+<g fill="url(#hole)" stroke="#e4eaf4" stroke-width="3"><rect x="462" y="163" width="116" height="98" rx="17"/><rect x="646" y="163" width="116" height="98" rx="17"/></g>
+<g clip-path="url(#body)"><rect x="280" y="341" width="334" height="847" fill="url(#light)"/><rect x="614" y="341" width="334" height="847" fill="url(#blue)"/><rect x="292" y="353" width="644" height="823" rx="118" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="12"/></g>
+<rect x="280" y="341" width="668" height="847" rx="130" fill="none" stroke="url(#edge)" stroke-width="7"/>
+<circle cx="614" cy="741" r="246" fill="#092d69" opacity=".14"/>
+<circle cx="614" cy="730" r="243" fill="url(#rim)" stroke="#e8f2ff" stroke-width="3"/>
+<circle cx="614" cy="730" r="217" fill="url(#badge)" stroke="#f5f9ff" stroke-width="3"/>
+<path d="M573 649 C658 582 761 577 789 624 C820 677 773 731 723 769 C756 727 783 675 745 642 C712 613 643 618 573 649Z" fill="#ffd500"/>
+<path d="M500 730 C446 769 417 816 456 851 C500 890 613 866 695 810 C615 839 535 849 493 827 C459 808 477 763 500 730Z" fill="#ff2435"/>
+<path d="M507 660 Q507 646 522 646 H551 Q561 646 568 656 L614 727 L661 656 Q668 646 679 646 H704 Q720 646 720 660 V797 Q720 810 706 810 H686 Q673 810 673 797 V718 L629 782 Q624 790 614 790 H608 Q600 790 595 782 L554 718 V797 Q554 810 541 810 H521 Q507 810 507 797Z" fill="url(#white)"/>
+</svg>

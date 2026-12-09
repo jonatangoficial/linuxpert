@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1254 1254">
+<title>Linuxpert GRUB Manager</title>
+<defs>
+ <linearGradient id="metal" x1="0" y1="0" x2="0.18" y2="1"><stop stop-color="#F5F7FC"/><stop offset=".58" stop-color="#E3E9F4"/><stop offset="1" stop-color="#AAB9D0"/></linearGradient>
+ <linearGradient id="stand" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#64758F"/><stop offset="1" stop-color="#D4DEED"/></linearGradient>
+ <linearGradient id="screen" x1=".3" y1="0" x2=".68" y2="1"><stop stop-color="#0877D8"/><stop offset=".42" stop-color="#0754B3"/><stop offset="1" stop-color="#062A70"/></linearGradient>
+ <linearGradient id="selection" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08B4EE"/><stop offset="1" stop-color="#0780E7"/></linearGradient>
+ <linearGradient id="entry" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#236AC5"/><stop offset="1" stop-color="#08469C"/></linearGradient>
+ <linearGradient id="tool" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FAFF"/><stop offset=".55" stop-color="#E1E7F2"/><stop offset="1" stop-color="#B2C0D7"/></linearGradient>
+ <clipPath id="display"><rect x="224" y="306" width="805" height="511" rx="38"/></clipPath>
+</defs>
+<!-- Monitor stand -->
+<path d="M500 857H753L765 929Q771 961 801 983H455Q478 955 485 920Z" fill="url(#stand)" stroke="#8A9AB2" stroke-width="5"/>
+<rect x="383" y="974" width="452" height="62" rx="31" fill="url(#metal)" stroke="#91A2BC" stroke-width="5"/>
+<path d="M413 982H802" stroke="#F8FAFF" stroke-width="5" stroke-linecap="round"/>
+<!-- Monitor frame -->
+<rect x="168" y="244" width="915" height="640" rx="91" fill="url(#metal)" stroke="#A8B7CD" stroke-width="6"/>
+<rect x="176" y="252" width="899" height="624" rx="83" fill="none" stroke="#F9FBFF" stroke-width="5"/>
+<rect x="224" y="306" width="805" height="511" rx="38" fill="url(#screen)" stroke="#687D9D" stroke-width="7"/>
+<g clip-path="url(#display)">
+ <rect x="224" y="306" width="217" height="511" fill="#062E78" opacity=".58"/>
+ <path d="M442 309V817" stroke="#35A5F5" stroke-width="8"/>
+ <!-- Settings gear -->
+ <g transform="translate(340 433)" fill="#F0F5FD">
+  <circle r="45"/>
+  <g><rect x="-11" y="-56" width="22" height="112" rx="5"/><rect x="-11" y="-56" width="22" height="112" rx="5" transform="rotate(45)"/><rect x="-11" y="-56" width="22" height="112" rx="5" transform="rotate(90)"/><rect x="-11" y="-56" width="22" height="112" rx="5" transform="rotate(135)"/></g>
+  <circle r="25" fill="#063779"/>
+ </g>
+ <g fill="#48ABF0" stroke="#71C5FF" stroke-width="2"><rect x="265" y="519" width="145" height="25" rx="12.5"/><rect x="265" y="575" width="145" height="25" rx="12.5"/><rect x="265" y="633" width="145" height="25" rx="12.5"/></g>
+ <!-- Boot entries -->
+ <rect x="476" y="398" width="521" height="99" rx="23" fill="url(#selection)" stroke="#29C2FA" stroke-width="2"/>
+ <rect x="476" y="519" width="521" height="94" rx="23" fill="url(#entry)" stroke="#2D76CE" stroke-width="2"/>
+ <rect x="476" y="632" width="521" height="96" rx="23" fill="url(#entry)" stroke="#2D76CE" stroke-width="2"/>
+ <g fill="none" stroke="#F2F6FE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="526" y="424" width="55" height="36" rx="4"/><path d="M553.5 460V473M541 473H566"/>
+  <rect x="526" y="543" width="55" height="36" rx="4"/><path d="M553.5 579V592M541 592H566"/>
+  <rect x="526" y="659" width="55" height="36" rx="4"/><path d="M553.5 695V708M541 708H566"/>
+ </g>
+ <rect x="626" y="436" width="238" height="25" rx="12.5" fill="#EAF7FF"/>
+ <rect x="626" y="552" width="237" height="25" rx="12.5" fill="#A8D1F3"/>
+ <rect x="626" y="667" width="193" height="25" rx="12.5" fill="#A8D1F3"/>
+</g>
+<!-- Wrench: independent scalable vector -->
+<path d="M989 601C934 585 884 617 862 661C849 688 845 717 850 746Q853 771 835 788L660 965Q636 989 648 1013Q658 1038 689 1043Q712 1047 731 1027L909 844Q921 831 944 834C1007 845 1053 810 1069 761C1077 739 1077 704 1071 681Q1068 671 1061 678L1009 731Q990 748 968 737Q936 724 937 695Q936 681 950 667L998 618Q1007 606 989 601Z" fill="#7A8DAA" stroke="#697C9B" stroke-width="4" transform="translate(4 6)"/>
+<path d="M989 601C934 585 884 617 862 661C849 688 845 717 850 746Q853 771 835 788L660 965Q636 989 648 1013Q658 1038 689 1043Q712 1047 731 1027L909 844Q921 831 944 834C1007 845 1053 810 1069 761C1077 739 1077 704 1071 681Q1068 671 1061 678L1009 731Q990 748 968 737Q936 724 937 695Q936 681 950 667L998 618Q1007 606 989 601Z" fill="url(#tool)" stroke="#F5F8FF" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="702" cy="984" r="24" fill="#627692" stroke="#F8FAFF" stroke-width="4"/>
+</svg>

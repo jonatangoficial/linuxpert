@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1248 1248">
+<title>Linuxpert Driver Manager — Blue</title>
+<defs>
+ <linearGradient id="ring" x1="0" y1="0" x2="0.35" y2="1"><stop stop-color="#00AEF4"/><stop offset="0.55" stop-color="#079EF6"/><stop offset="1" stop-color="#0077E9"/></linearGradient>
+ <radialGradient id="disk" cx=".36" cy=".22" r=".85"><stop stop-color="#101D30"/><stop offset="1" stop-color="#071124"/></radialGradient>
+ <linearGradient id="gear" x1=".18" y1="0" x2=".68" y2="1"><stop stop-color="#6AE8F5"/><stop offset=".35" stop-color="#08C2EF"/><stop offset="1" stop-color="#0073EB"/></linearGradient>
+ <linearGradient id="arrow" x1=".1" y1=".12" x2=".9" y2=".8"><stop stop-color="#78EAF8"/><stop offset=".42" stop-color="#00B7EF"/><stop offset="1" stop-color="#006AE6"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#BAF6FF" stop-opacity=".85"/><stop offset=".5" stop-color="#40D4FF" stop-opacity=".48"/><stop offset="1" stop-color="#188FEF" stop-opacity=".8"/></linearGradient>
+</defs>
+<circle cx="616" cy="621" r="479" fill="url(#ring)" stroke="#13B6F8" stroke-width="4"/>
+<circle cx="616" cy="621" r="423" fill="url(#disk)"/>
+<g fill="url(#gear)" stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round">
+<path d="M536 432 L536 395 Q536 361 571 361 H603 Q638 361 638 395 V430 Q655 435 673 444 Q688 453 681 469 L656 503 Q647 518 633 512 C551 481 480 540 480 612 C480 676 528 720 590 720 C642 720 667 686 677 641 Q681 626 689 635 Q696 643 693 667 C686 741 628 815 559 847 Q536 858 534 832 L531 788 Q489 776 454 743 L423 762 Q398 775 382 755 L356 714 Q343 691 367 674 L402 649 Q390 607 405 559 L374 541 Q349 526 364 498 L388 461 Q405 438 431 451 L461 472 Q494 445 536 432 Z"/>
+<path d="M621 556 C618 544 586 540 562 549 C532 559 516 586 517 614 C518 651 545 679 582 680 C615 680 643 658 649 626 Q653 611 637 611 H618 Q588 611 604 580 Z"/>
+</g>
+<path d="M587 866 C667 814 730 727 729 613 Q729 591 709 591 H666 Q638 591 647 562 L757 414 Q779 383 804 411 L915 556 Q934 589 900 591 H864 Q850 591 848 609 C827 760 745 853 612 892 Q586 900 584 881 Q583 873 587 866 Z" fill="url(#arrow)" stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

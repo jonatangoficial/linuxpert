@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1254 1254">
+  <title>Linuxpert Desinstalador de Programas</title>
+  <defs>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c0c12"/><stop offset="1" stop-color="#05050a"/></linearGradient>
+  </defs>
+  <circle cx="627" cy="627" r="471" fill="#ff0805"/>
+  <circle cx="627" cy="627" r="411" fill="url(#dark)"/>
+  <path transform="translate(7 4)" fill="#ff0805" fill-rule="evenodd" d="M 533,391 H 671 C 786,391 849,455 849,562 C 849,720 748,854 586,854 H 417 Q 382,854 392,820 L 492,422 Q 500,391 533,391 Z M 566,458 L 484,779 H 594 C 694,779 761,673 761,562 C 761,494 722,458 653,458 Z"/>
+</svg>

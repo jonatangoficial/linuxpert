@@ -39,7 +39,7 @@ A versão **V6 Modular** apresenta uma experiência de descoberta inspirada nas 
 | **Grade e lista** | Alternância de visualização e ordenação alfabética |
 | **Páginas individuais** | Descrição, categoria, plataforma e botão Download com aviso de lançamento para aplicativos ainda indisponíveis |
 | **Temas claro e escuro** | Preferência visual salva localmente no navegador |
-| **Identidade Linuxpert** | Mascote oficial e ícones provisórios para o catálogo |
+| **Identidade Linuxpert** | Mascote oficial e ícones originais dos aplicativos, com provisórios apenas onde ainda faltam arquivos |
 
 A interface foi desenvolvida em HTML, CSS e JavaScript puro, com CSS Grid, Flexbox e consultas de contêiner.
 
@@ -101,7 +101,7 @@ A interface foi desenvolvida em HTML, CSS e JavaScript puro, com CSS Grid, Flexb
 2. Escolha o aplicativo e clique em **Download**.
 3. Consulte as instruções, a disponibilidade e os requisitos do programa.
 
-> Os links individuais de download e os ícones definitivos serão cadastrados conforme a disponibilização de cada aplicativo. Enquanto isso, os aplicativos sem link cadastrado exibem um aviso **Em breve!** ao clicar em Download. No momento, todos os 25 aplicativos aguardam lançamento. Cada download será liberado individualmente quando o aplicativo for publicado e possuir um link real; até lá, o botão exibirá o aviso. A presença no catálogo não significa que já exista um pacote publicado.
+> Os links individuais de download serão cadastrados conforme a disponibilização de cada aplicativo. Os ícones oficiais são adicionados ao catálogo conforme são recebidos. Enquanto isso, os aplicativos sem link cadastrado exibem um aviso **Em breve!** ao clicar em Download. No momento, todos os 25 aplicativos aguardam lançamento. Cada download será liberado individualmente quando o aplicativo for publicado e possuir um link real; até lá, o botão exibirá o aviso. A presença no catálogo não significa que já exista um pacote publicado.
 
 ### Formatos de distribuição previstos
 
@@ -134,7 +134,7 @@ A loja é estática e não exige servidor de aplicações ou instalação de fra
 
 - HTML5, CSS3 e JavaScript
 - GitHub Pages
-- Ícones SVG e mascote incorporado ao HTML
+- Ícones SVG oficiais em `assets/icons/` e mascote incorporado ao HTML
 - Navegação por URL e preferências locais
 
 Para visualizar o projeto localmente, abra o arquivo `index.html` no navegador.

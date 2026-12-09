@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1254 1254">
+<title>Linuxpert UEFI Manager</title>
+<defs>
+ <linearGradient id="top" x1="0" y1="0.1" x2="1" y2="0.7"><stop stop-color="#43e9fa"/><stop offset=".45" stop-color="#009cf2"/><stop offset="1" stop-color="#0079e8"/></linearGradient>
+ <linearGradient id="left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0067eb"/><stop offset=".5" stop-color="#0045af"/><stop offset="1" stop-color="#063084"/></linearGradient>
+ <linearGradient id="right" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#00318e"/><stop offset=".45" stop-color="#062459"/><stop offset="1" stop-color="#0755c0"/></linearGradient>
+ <linearGradient id="white" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#b3c9ee"/></linearGradient>
+ <linearGradient id="slot" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#e5f5ff"/><stop offset="1" stop-color="#0097ee"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7cfaff"/><stop offset=".55" stop-color="#0099ee"/><stop offset="1" stop-color="#0065dc"/></linearGradient>
+</defs>
+<!-- rounded isometric cube silhouette -->
+<path d="M117 401 Q117 339 172 303 L568 66 Q623 34 677 64 L750 108 Q765 117 765 137 V163 L780 155 Q821 135 853 156 L904 188 Q915 196 915 219 V257 L939 249 Q974 239 1011 262 L1080 302 Q1134 333 1134 401 V833 Q1134 909 1071 950 L682 1180 Q625 1213 570 1180 L172 951 Q117 919 117 855 Z" fill="url(#edge)"/>
+<!-- blue side faces -->
+<path d="M123 408 Q123 359 165 380 L568 617 Q599 635 599 680 V1125 Q599 1185 557 1160 L174 936 Q123 906 123 850 Z" fill="url(#left)"/>
+<path d="M609 680 Q609 641 652 614 L1083 377 Q1126 354 1126 408 V841 Q1126 906 1071 938 L668 1172 Q609 1200 609 1134 Z" fill="url(#right)"/>
+<!-- top with cut-in U and central raised bar -->
+<path d="M124 403 Q124 346 179 311 L573 73 Q623 44 673 72 L747 116 L405 320 Q346 355 393 389 L493 449 Q545 480 602 451 L929 264 Q974 241 1010 265 L1085 311 Q1128 335 1128 393 Q1113 354 1082 374 L653 609 Q616 632 580 610 L168 374 Q138 357 124 403 Z" fill="url(#top)" stroke="#59e7f8" stroke-width="3" stroke-linejoin="round"/>
+<path d="M747 116 L747 164 L450 341 Q416 362 439 381 L502 419 Q544 442 583 420 L908 215 L908 259 L602 451 Q545 480 493 449 L393 389 Q346 355 405 320 Z" fill="#052b76"/>
+<path d="M483 337 L783 159 Q819 138 850 158 L908 197 L566 398 Q524 422 489 395 Q455 371 483 337 Z" fill="url(#slot)" stroke="#92d9ff" stroke-width="3"/>
+<!-- e: custom projected outline, no font dependencies -->
+<g transform="matrix(.95 .55 0 1.08 193 483)">
+ <path fill="url(#white)" fill-rule="evenodd" d="M176 0 C65 0 0 77 0 210 C0 342 73 417 184 417 C241 417 291 395 332 355 L281 293 C252 322 223 334 185 334 C135 334 105 307 97 250 L320 250 Q353 250 353 218 C353 83 289 0 176 0 Z M97 168 C105 108 132 80 177 80 C222 80 249 111 255 168 Z"/>
+</g>
+<!-- f and i: custom projected outlines -->
+<g transform="matrix(.9 -.51 0 1.07 665 638)" fill="url(#white)">
+ <path d="M72 374 Q55 374 55 357 V198 H20 Q0 198 0 178 V143 Q0 123 20 123 H55 V110 C55 36 107 0 190 0 H240 Q268 0 268 25 V52 Q268 80 240 80 H199 C161 80 151 92 151 119 V123 H224 Q244 123 244 143 V178 Q244 198 224 198 H151 V357 Q151 374 132 374 Z"/>
+ <ellipse cx="362" cy="44" rx="52" ry="43"/>
+ <rect x="311" y="113" width="102" height="261" rx="20"/>
+</g>
+</svg>

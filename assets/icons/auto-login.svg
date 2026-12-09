@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1254 1254">
+ <title>Linuxpert Login Automático</title>
+ <defs>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0BA3F7"/><stop offset="1" stop-color="#0878EA"/></linearGradient>
+  <radialGradient id="disk"><stop stop-color="#082641"/><stop offset="1" stop-color="#02172E"/></radialGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F7FC"/><stop offset="1" stop-color="#C2D5EC"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="0.75" y2="1"><stop stop-color="#059AF2"/><stop offset="1" stop-color="#0064DD"/></linearGradient>
+ </defs>
+ <circle cx="616" cy="627" r="584" fill="url(#ring)"/>
+ <circle cx="616" cy="627" r="519" fill="url(#disk)"/>
+ <!-- Login flow behind the padlock -->
+ <path d="M437 496 C333 514 261 562 261 624 C261 717 404 768 570 769 C648 769 704 761 734 750 L734 696 C675 709 624 716 570 716 C436 716 331 681 331 622 C331 587 374 557 437 538 Z" fill="url(#blue)"/>
+ <!-- Shackle and lock body -->
+ <path d="M494 442 V357 C494 286 548 237 620 237 C692 237 746 286 746 357 V442" fill="none" stroke="url(#silver)" stroke-width="58" stroke-linecap="round"/>
+ <rect x="424" y="413" width="390" height="271" rx="46" fill="url(#silver)"/>
+ <path d="M620 477 C596 477 576 496 576 520 C576 537 585 550 599 559 L583 615 Q578 628 592 628 H647 Q660 628 656 615 L640 559 C654 550 663 537 663 520 C663 496 644 477 620 477 Z" fill="#031C32"/>
+ <!-- Confirmation badge -->
+ <circle cx="852" cy="405" r="129" fill="#02172E"/>
+ <circle cx="852" cy="405" r="122" fill="url(#blue)"/>
+ <path d="M801 414 L838 452 L923 365" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+ <!-- Front of the arrow -->
+ <path d="M729 649 Q729 633 744 642 L843 709 Q858 719 844 731 L748 799 Q729 810 729 789 V750 C675 762 623 769 570 769 L570 716 C630 716 683 709 729 697 Z" fill="url(#blue)"/>
+ <!-- Password field and four vector asterisks -->
+ <rect x="264" y="799" width="712" height="195" rx="78" fill="url(#blue)"/>
+ <g stroke="#FFFFFF" stroke-width="21" stroke-linecap="round" fill="none">
+  <path d="M414 848V936 M375.9 870L452.1 914 M375.9 914L452.1 870"/>
+  <path d="M555 848V936 M516.9 870L593.1 914 M516.9 914L593.1 870"/>
+  <path d="M695 848V936 M656.9 870L733.1 914 M656.9 914L733.1 870"/>
+  <path d="M835 848V936 M796.9 870L873.1 914 M796.9 914L873.1 870"/>
+ </g>
+</svg>
